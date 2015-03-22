@@ -7,6 +7,6 @@ the RestComm platform is built on top of the industry leading Mobicents Sip Serv
 Mobicents Media Server providing the robustness and performance these platforms are already
 known to deliver.
 
-The restcomm php library lets you write PHP code to build RCML verbs and too make HTTP requests to the restcomm API.
+The restcomm php library lets you write PHP code to build RCML verbs and to make HTTP requests to the restcomm API.
 
 
